@@ -1,0 +1,120 @@
+2026-07-03 14:58:49	[Main thread]	FATAL			object 'extraLog' not found
+2026-07-03 14:58:49	[Main thread]	FATAL			object 'extraLog' not found
+2026-07-03 14:58:49	[Main thread]	FATAL			object 'extraLog' not found
+2026-07-03 14:59:00	[Main thread]	INFO			Creating cohorts
+2026-07-03 14:59:00	[Main thread]	INFO			Creating cohorts
+2026-07-03 14:59:00	[Main thread]	INFO			Creating cohorts
+2026-07-03 14:59:00	[Main thread]	INFO	DatabaseConnector	connectPostgreSql	Connecting using PostgreSQL driver
+2026-07-03 14:59:00	[Main thread]	INFO	DatabaseConnector	connectPostgreSql	Connecting using PostgreSQL driver
+2026-07-03 14:59:00	[Main thread]	INFO	DatabaseConnector	connectPostgreSql	Connecting using PostgreSQL driver
+2026-07-03 14:59:01	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "SAB_COHORTS" already exists and in incremental mode, so not recreating it.
+2026-07-03 14:59:01	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "SAB_COHORTS" already exists and in incremental mode, so not recreating it.
+2026-07-03 14:59:01	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "SAB_COHORTS" already exists and in incremental mode, so not recreating it.
+2026-07-03 14:59:01	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "SAB_COHORTS" already exists and in incremental mode, so not recreating it.
+2026-07-03 14:59:01	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "SAB_COHORTS" already exists and in incremental mode, so not recreating it.
+2026-07-03 14:59:01	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "SAB_COHORTS" already exists and in incremental mode, so not recreating it.
+2026-07-03 14:59:01	[Main thread]	INFO	CohortGenerator	createCohortTables	Creating cohort tables
+2026-07-03 14:59:01	[Main thread]	INFO	CohortGenerator	createCohortTables	Creating cohort tables
+2026-07-03 14:59:01	[Main thread]	INFO	CohortGenerator	createCohortTables	Creating cohort tables
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_inclusion
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_inclusion
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_inclusion
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_inclusion_result
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_inclusion_result
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_inclusion_result
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_inclusion_stats
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_inclusion_stats
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_inclusion_stats
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_summary_stats
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_summary_stats
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_summary_stats
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_censor_stats
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_censor_stats
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_censor_stats
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_subset_attrition
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_subset_attrition
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_subset_attrition
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_checksum
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_checksum
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	logCreateTableMessage	- Created table synpuf_110k.ayman_hijazy_results.SAB_COHORTS_checksum
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	createCohortTables	Creating cohort tables took 2.76secs
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	createCohortTables	Creating cohort tables took 2.76secs
+2026-07-03 14:59:02	[Main thread]	INFO	CohortGenerator	createCohortTables	Creating cohort tables took 2.76secs
+2026-07-03 14:59:13	[Main thread]	FATAL			could not find function "%>%"
+2026-07-03 14:59:13	[Main thread]	FATAL			could not find function "%>%"
+2026-07-03 14:59:13	[Main thread]	FATAL			could not find function "%>%"
+2026-07-03 14:59:18	[Main thread]	INFO			 Attaching package: ‘dplyr’  
+2026-07-03 14:59:18	[Main thread]	INFO			 Attaching package: ‘dplyr’  
+2026-07-03 14:59:18	[Main thread]	INFO			 Attaching package: ‘dplyr’  
+2026-07-03 14:59:18	[Main thread]	INFO			The following objects are masked from ‘package:stats’:      filter, lag  
+2026-07-03 14:59:18	[Main thread]	INFO			The following objects are masked from ‘package:stats’:      filter, lag  
+2026-07-03 14:59:18	[Main thread]	INFO			The following objects are masked from ‘package:stats’:      filter, lag  
+2026-07-03 14:59:18	[Main thread]	INFO			The following objects are masked from ‘package:base’:      intersect, setdiff, setequal, union  
+2026-07-03 14:59:18	[Main thread]	INFO			The following objects are masked from ‘package:base’:      intersect, setdiff, setequal, union  
+2026-07-03 14:59:18	[Main thread]	INFO			The following objects are masked from ‘package:base’:      intersect, setdiff, setequal, union  
+2026-07-03 14:59:18	[Main thread]	INFO	CohortGenerator	getCohortDefinitionSet	Loading cohortDefinitionSet
+2026-07-03 14:59:18	[Main thread]	INFO	CohortGenerator	getCohortDefinitionSet	Loading cohortDefinitionSet
+2026-07-03 14:59:18	[Main thread]	INFO	CohortGenerator	getCohortDefinitionSet	Loading cohortDefinitionSet
+2026-07-03 14:59:18	[Main thread]	FATAL	CohortGenerator	getPath	object 'packageWithCohortDefinitions' not found
+2026-07-03 14:59:18	[Main thread]	FATAL	CohortGenerator	getPath	object 'packageWithCohortDefinitions' not found
+2026-07-03 14:59:18	[Main thread]	FATAL	CohortGenerator	getPath	object 'packageWithCohortDefinitions' not found
+2026-07-03 14:59:48	[Main thread]	INFO	CohortGenerator	getCohortDefinitionSet	Loading cohortDefinitionSet
+2026-07-03 14:59:48	[Main thread]	INFO	CohortGenerator	getCohortDefinitionSet	Loading cohortDefinitionSet
+2026-07-03 14:59:48	[Main thread]	INFO	CohortGenerator	getCohortDefinitionSet	Loading cohortDefinitionSet
+2026-07-03 15:00:05	[Main thread]	FATAL	CohortGenerator	generateCohortSet	object 'incrementalFolder' not found
+2026-07-03 15:00:05	[Main thread]	FATAL	CohortGenerator	generateCohortSet	object 'incrementalFolder' not found
+2026-07-03 15:00:05	[Main thread]	FATAL	CohortGenerator	generateCohortSet	object 'incrementalFolder' not found
+2026-07-03 15:00:43	[Main thread]	WARN	CohortGenerator	generateCohortSet	incrementalFolder parameter is no longer used and will be removed in a future version
+2026-07-03 15:00:43	[Main thread]	WARN	CohortGenerator	generateCohortSet	incrementalFolder parameter is no longer used and will be removed in a future version
+2026-07-03 15:00:43	[Main thread]	WARN	CohortGenerator	generateCohortSet	incrementalFolder parameter is no longer used and will be removed in a future version
+2026-07-03 15:00:43	[Main thread]	INFO	DatabaseConnector	connectPostgreSql	Connecting using PostgreSQL driver
+2026-07-03 15:00:43	[Main thread]	INFO	DatabaseConnector	connectPostgreSql	Connecting using PostgreSQL driver
+2026-07-03 15:00:43	[Main thread]	INFO	DatabaseConnector	connectPostgreSql	Connecting using PostgreSQL driver
+2026-07-03 15:00:44	[Main thread]	INFO	CohortGenerator	generateCohortSet	Skipping cohorts already generated:  
+2026-07-03 15:00:44	[Main thread]	INFO	CohortGenerator	generateCohortSet	Skipping cohorts already generated:  
+2026-07-03 15:00:44	[Main thread]	INFO	CohortGenerator	generateCohortSet	Skipping cohorts already generated:  
+2026-07-03 15:00:44	[Main thread]	TRACE	CohortGenerator	generateCohortSet	Initiating cluster consisting only of main thread
+2026-07-03 15:00:44	[Main thread]	TRACE	CohortGenerator	generateCohortSet	Initiating cluster consisting only of main thread
+2026-07-03 15:00:44	[Main thread]	TRACE	CohortGenerator	generateCohortSet	Initiating cluster consisting only of main thread
+2026-07-03 15:00:44	[Main thread]	INFO	CohortGenerator	FUN	1/44- Generating cohort: Mortality (all-cause, cardiovascular, renal) (id = 1273)
+2026-07-03 15:00:44	[Main thread]	INFO	CohortGenerator	FUN	1/44- Generating cohort: Mortality (all-cause, cardiovascular, renal) (id = 1273)
+2026-07-03 15:00:44	[Main thread]	INFO	CohortGenerator	FUN	1/44- Generating cohort: Mortality (all-cause, cardiovascular, renal) (id = 1273)
+2026-07-03 15:00:48	[Main thread]	INFO	DatabaseConnector	executeSql	Executing SQL took 3.18 secs
+2026-07-03 15:00:48	[Main thread]	INFO	DatabaseConnector	executeSql	Executing SQL took 3.18 secs
+2026-07-03 15:00:48	[Main thread]	INFO	DatabaseConnector	executeSql	Executing SQL took 3.18 secs
+2026-07-03 15:00:49	[Main thread]	INFO	CohortGenerator	FUN	2/44- Generating cohort: Chronic Kidney Disease (id = 1274)
+2026-07-03 15:00:49	[Main thread]	INFO	CohortGenerator	FUN	2/44- Generating cohort: Chronic Kidney Disease (id = 1274)
+2026-07-03 15:00:49	[Main thread]	INFO	CohortGenerator	FUN	2/44- Generating cohort: Chronic Kidney Disease (id = 1274)
+2026-07-03 15:01:47	[Main thread]	INFO	ENLTNdiagnostics	execute	Creating cohorts
+2026-07-03 15:01:47	[Main thread]	INFO	DatabaseConnector	connectPostgreSql	Connecting using PostgreSQL driver
+2026-07-03 15:01:48	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:01:48	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:01:48	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_inclusion" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:01:48	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_inclusion_result" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:01:48	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_inclusion_stats" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:01:48	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_summary_stats" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:01:48	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_censor_stats" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:01:48	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_subset_attrition" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:01:48	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_checksum" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:01:48	[Main thread]	INFO	CohortGenerator	getCohortDefinitionSet	Loading cohortDefinitionSet
+2026-07-03 15:01:48	[Main thread]	FATAL	cli	cli_abort	[38;5;232mdoes not exist in current working directory: ]8;;file://C:/git_clone/ENLTNdiagnostics[34mC:/git_clone/ENLTNdiagnostics[38;5;232m]8;;.[39m
+2026-07-03 15:02:59	[Main thread]	INFO	ENLTNdiagnostics	execute	Creating cohorts
+2026-07-03 15:06:33	[Main thread]	INFO	ENLTNdiagnostics	execute	Creating cohorts
+2026-07-03 15:06:33	[Main thread]	INFO	DatabaseConnector	connectPostgreSql	Connecting using PostgreSQL driver
+2026-07-03 15:06:34	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:06:34	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:06:34	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_inclusion" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:06:34	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_inclusion_result" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:06:34	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_inclusion_stats" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:06:34	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_summary_stats" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:06:34	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_censor_stats" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:06:34	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_subset_attrition" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:06:34	[Main thread]	INFO	CohortGenerator	createCohortTables	Table "cohort_checksum" already exists and in incremental mode, so not recreating it.
+2026-07-03 15:06:34	[Main thread]	INFO	CohortGenerator	getCohortDefinitionSet	Loading cohortDefinitionSet
+2026-07-03 15:06:35	[Main thread]	WARN	CohortGenerator	generateCohortSet	incrementalFolder parameter is no longer used and will be removed in a future version
+2026-07-03 15:06:35	[Main thread]	INFO	DatabaseConnector	connectPostgreSql	Connecting using PostgreSQL driver
+2026-07-03 15:06:36	[Main thread]	INFO	CohortGenerator	generateCohortSet	Skipping cohorts already generated:  1277, 1283, 1305, 1314
+2026-07-03 15:06:36	[Main thread]	TRACE	CohortGenerator	generateCohortSet	Initiating cluster consisting only of main thread
+2026-07-03 15:06:36	[Main thread]	INFO	CohortGenerator	FUN	1/44- Generating cohort: Mortality (all-cause, cardiovascular, renal) (id = 1273)
+2026-07-03 15:06:40	[Main thread]	INFO	DatabaseConnector	executeSql	Executing SQL took 3.66 secs
+2026-07-03 15:06:41	[Main thread]	INFO	CohortGenerator	FUN	2/44- Generating cohort: Chronic Kidney Disease (id = 1274)
